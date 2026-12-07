@@ -20,3 +20,5 @@ Lighthouse 13.7.0 ran locally on 7 December 2026. The Accessibility category sco
 
 ## Research status
 The supplied record contains no completed resident sessions, independent heuristic evaluations or evaluator-led walkthrough. The accompanying evidence package contains the study forms, browser captures and original Lighthouse exports.
+
+<img width="1000" height="1575" alt="clipboard" src="https://github.com/user-attachments/assets/351eccf2-6aa9-41e5-89b6-5e94a34d3a99" />
