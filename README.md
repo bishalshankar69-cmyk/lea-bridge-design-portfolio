@@ -16,7 +16,7 @@ The weekly log groups work by study topic. The records give milestone dates but 
 
 | Study week | Work completed | Next learning task |
 | --- | --- | --- |
-| [1 · Resident needs](week-1/README.md) | Used Margaret’s example to identify what a resident needs to choose a session — time, place and a next action. | Observe whether a resident can find a session independently. |
+| [1 · Resident needs](week-1/README.md) | Documented Karen’s fictional resident profile and identified the time, place and next step in the booking task. | Observe whether a resident can find a session independently. |
 | [2 · Interface design](week-2/README.md) | Compared three layouts and selected visible homepage destinations and a single-page booking form. | Collect dated feedback on the options. |
 | [3 · Web development](week-3/README.md) | Connected six pages and carried the selected activity from the listing into the booking form. | Check what the listing shows after the last sample event expires. |
 | [4 · Booking feedback](week-4/README.md) | Followed Digital Drop-in to a demo confirmation. Switching to Chair yoga changed the displayed date from 10 to 9 December. | Ask a resident what the confirmation tells them. |
@@ -35,7 +35,13 @@ The weekly log groups work by study topic. The records give milestone dates but 
 To try the prototype locally, download the repository, extract it and open `index.html`. Start at Activities, choose an upcoming session if one is listed, then follow it through Booking.
 
 ## Persona and task
-Margaret is an illustrative resident who wants help using a phone. She needs a session time, place and clear next step. A category labelled Digital support helps her recognise the topic. Activities gives her a specific session and a booking route.
+**Fictional profile · Lea Bridge**
+
+### Karen's story
+
+Karen is a 59-year-old Danish baker. She has called Lea Bridge home since she was 26, when she bought her house in the neighbourhood. Before opening her own bakery, Karen worked as a head baker at Ole & Steen.
+
+Today, she runs a small family bakery with her daughter, Luna, and her husband, Jack. Together, they bring their baking skills and a warm welcome to the local community.
 
 ## Three digital wireframes
 These diagrams reconstruct the project concepts. Original sketch photographs and dated peer feedback were unavailable.
@@ -54,4 +60,5 @@ Lighthouse 13.7.0 ran locally on 7 December 2026. The Accessibility category sco
 ## Research status
 The supplied record contains no completed resident sessions, independent heuristic evaluations or evaluator-led walkthrough. The accompanying evidence package contains the study forms, browser captures and original Lighthouse exports.
 
-<img width="1000" height="1575" alt="clipboard" src="https://github.com/user-attachments/assets/351eccf2-6aa9-41e5-89b6-5e94a34d3a99" />
+
+<img width="1000" height="1582" alt="clipboard" src="https://github.com/user-attachments/assets/83cad8d8-7f43-4e07-8321-f679e6532b35" />
