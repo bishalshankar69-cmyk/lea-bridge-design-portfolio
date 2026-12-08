@@ -1,5 +1,38 @@
 # Lea Bridge Community Wellbeing Hub
-Design process portfolio · 7 December 2026
+**505IT · HCI and Web Development learning portfolio**
+
+[Timekeeping](#timekeeping) · [Weekly work completed](#weekly-progress) · [Website code](#website-code)
+
+## Timekeeping
+
+| Date | Recorded milestone |
+| --- | --- |
+| 7 December 2026 | Ran the [accessibility check](#six-page-accessibility-check) on all six prototype pages. |
+| 8 December 2026 | Verified all eight website source files on `main`. Seven were added that day and the portfolio page was already present. |
+
+The weekly log groups work by study topic. The records give milestone dates but no start times, finish times or hours worked. For the next study session, record the date, task, start and finish times, breaks, minutes spent and a link to the result.
+
+## Weekly progress
+
+| Study week | Work completed | Next learning task |
+| --- | --- | --- |
+| [1 · Resident needs](week-1/README.md) | Used Margaret’s example to identify what a resident needs to choose a session — time, place and a next action. | Observe whether a resident can find a session independently. |
+| [2 · Interface design](week-2/README.md) | Compared three layouts and selected visible homepage destinations and a single-page booking form. | Collect dated feedback on the options. |
+| [3 · Web development](week-3/README.md) | Connected six pages and carried the selected activity from the listing into the booking form. | Check what the listing shows after the last sample event expires. |
+| [4 · Booking feedback](week-4/README.md) | Followed Digital Drop-in to a demo confirmation. Switching to Chair yoga changed the displayed date from 10 to 9 December. | Ask a resident what the confirmation tells them. |
+| [5 · Accessibility](week-5/README.md) | Checked a footer link by keyboard. Its focus outline contrast rose from 1.72:1 to 11.72:1. | Repeat checks with images present and test with a screen reader. |
+| [6 · Resident testing](week-6/README.md) | Planned the next evaluation. Resident sessions are pending. | Record task completion, prompts and errors, then compare the routes. |
+
+## Website code
+
+| Learning topic | Where to inspect it | What to trace |
+| --- | --- | --- |
+| Navigation and page structure | [Home](index.html), [Services](services.html), [Portfolio story](portfolio.html) | Follow the shared navigation and the skip link to each page’s main content. |
+| Activities and booking | [Activity listing](events.html), [Booking form](confirmation.html), [activity-card code](main.js#L82), [booking code](main.js#L275) | Follow an activity from its card to the form and see how changing the selection updates the date. |
+| Form validation and feedback | [Contact form](contact.html), [contact validation](main.js#L357) | Compare the labelled fields with the checks and error messages in the script. |
+| Responsive layout | [Stylesheet](styles.css), [media queries](styles.css#L391) | Compare the layout rules at different screen widths and find the reduced-motion setting. |
+
+To try the prototype locally, download the repository, extract it and open `index.html`. Start at Activities, choose an upcoming session if one is listed, then follow it through Booking.
 
 ## Persona and task
 Margaret is an illustrative resident who wants help using a phone. She needs a session time, place and clear next step. A category labelled Digital support helps her recognise the topic. Activities gives her a specific session and a booking route.
